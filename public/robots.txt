@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
 
+# Shared profile invites (/u/<CODE>) name a real person and show their
+# avatar. They are meant for whoever was handed the link, not for search.
+# A link posted in a public group would otherwise put that person's name
+# into the index.
+Disallow: /u/
+
 Sitemap: https://stepbattle.fit/sitemap.xml
