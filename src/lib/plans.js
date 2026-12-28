@@ -22,17 +22,16 @@ export const PLANS = {
   },
   family: {
     tier: "family",
-    name: "Family Pass",
+    name: "Max Pass",
     monthlyRupees: 299,
     yearlyRupees: 2999,
     features: [
-      "60 battle entries / month · each",
-      "30 battles you can create · each",
-      "Unlimited public joins · each",
-      "60 private joins · each",
+      "60 battle entries / month",
+      "30 battles you can create",
+      "Unlimited public joins",
+      "60 private joins",
       "6 months battle history",
-      "1000 XP monthly streak bonus · each",
-      "Share with up to 4 accounts",
+      "1000 XP monthly streak bonus",
     ],
   },
 };

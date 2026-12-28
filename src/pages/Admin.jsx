@@ -412,7 +412,7 @@ function MetricsView({ authHeader, cache, setCache }) {
   const cards = [
     { label: "Total Users", value: c.totalUsers },
     { label: "Active Pro", value: c.activePro },
-    { label: "Active Family", value: c.activeFamily },
+    { label: "Active Max", value: c.activeFamily },
     {
       label: "MTD Revenue",
       value: `₹${(c.mtdRevenueRupees ?? 0).toLocaleString("en-IN")}`,

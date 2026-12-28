@@ -40,7 +40,7 @@ export default function Terms() {
 
         <h2>3. Subscriptions and payments</h2>
         <p>
-          Paid tiers (Pro, Family) are charged in advance through
+          Paid tiers (Pro, Max) are charged in advance through
           Razorpay. Prices are shown in Indian Rupees (INR).
           Subscriptions renew only when you initiate the next payment
           — StepBattle does not auto-charge cards on file. See our

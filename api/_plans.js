@@ -12,7 +12,7 @@ export const PLANS = {
   },
   family: {
     tier: "family",
-    name: "Family Pass",
+    name: "Max Pass",
     monthlyRupees: 299,
     yearlyRupees: 2999,
   },

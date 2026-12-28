@@ -56,7 +56,7 @@ export default function Privacy() {
         <ul>
           <li>Run battles, missions, streaks, and leaderboards.</li>
           <li>Send push notifications you've opted into.</li>
-          <li>Charge for Pro / Family subscriptions.</li>
+          <li>Charge for Pro / Max subscriptions.</li>
           <li>
             Diagnose bugs and crashes (anonymised where possible).
           </li>
