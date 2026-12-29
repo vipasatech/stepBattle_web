@@ -13,7 +13,7 @@ export default function Privacy() {
       </Link>
       <article className={styles.article}>
         <h1>Privacy Policy</h1>
-        <p className={styles.meta}>Last updated: 17 July 2026</p>
+        <p className={styles.meta}>Last updated: 29 December 2026</p>
 
         <p>
           This Privacy Policy explains what data StepBattle collects,
@@ -28,6 +28,12 @@ export default function Privacy() {
             <strong>Account info</strong> — email address, display
             name, and (if you set them) a preferred name, date of
             birth, gender, fitness level, and phone number.
+          </li>
+          <li>
+            <strong>Body measurements</strong> — your height and
+            weight, only if you enter them. We use them to suggest
+            your daily step goal and to estimate calories. They are
+            never shown on your profile.
           </li>
           <li>
             <strong>Activity data</strong> — step counts, distance,

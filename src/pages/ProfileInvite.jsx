@@ -26,12 +26,8 @@ import styles from "./ProfileInvite.module.css";
 const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.stepbattle.stepbattle";
 
-/// StepBattle is not on the App Store yet, so the iPhone route is the
-/// public TestFlight link. Sending iPhone visitors to
-/// apps.apple.com/app/id6836257537 lands them on "App Not Available",
-/// which is what happened on 2026-12-10 the first time a link was shared.
-/// Swap this back to the App Store URL on release.
-const TESTFLIGHT_URL = "https://testflight.apple.com/join/QMyYXT2a";
+/// StepBattle is on the App Store (live since 2026-12-25).
+const APP_STORE_URL = "https://apps.apple.com/app/id6836257537";
 
 /// Flip to true once BOTH handovers work, which turns the "open this link
 /// again from your phone" line back on. Until then it is a false promise.
@@ -42,8 +38,8 @@ const DEEP_LINKS_LIVE = false;
 
 /// Delay before sending an Android phone to Google Play. Long enough to
 /// read who shared the link, short enough not to feel stuck. Desktop never
-/// auto-redirects, and neither does iPhone: TestFlight is a deliberate
-/// choice to opt into a beta, not somewhere to be dropped unasked.
+/// auto-redirects, and neither does iPhone (unchanged from the beta days:
+/// the visitor taps the App Store button themselves).
 const REDIRECT_DELAY_MS = 1600;
 
 function detectPlatform() {
@@ -70,9 +66,9 @@ export default function ProfileInvite() {
   const timerRef = useRef(null);
 
   const isAndroid = platform === "android";
-  const storeUrl = isAndroid ? PLAY_STORE_URL : TESTFLIGHT_URL;
-  const storeName = isAndroid ? "Google Play" : "TestFlight";
-  const ctaLabel = isAndroid ? "Get StepBattle" : "Join the iPhone beta";
+  const storeUrl = isAndroid ? PLAY_STORE_URL : APP_STORE_URL;
+  const storeName = isAndroid ? "Google Play" : "the App Store";
+  const ctaLabel = "Get StepBattle";
   const isMobile = platform === "ios" || platform === "android";
   // Derived rather than stored: it is exactly "we are on Android and the
   // lookup has settled", which is when the redirect timer is armed.
@@ -176,12 +172,12 @@ export default function ProfileInvite() {
             <div className={styles.storeRow}>
               <a
                 className={styles.storeBtn}
-                href={TESTFLIGHT_URL}
+                href={APP_STORE_URL}
                 target="_blank"
                 rel="noreferrer"
               >
                 <Apple size={16} />
-                <span>iPhone beta</span>
+                <span>App Store</span>
               </a>
               <a
                 className={styles.storeBtn}

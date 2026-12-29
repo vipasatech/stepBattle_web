@@ -116,8 +116,11 @@ export default function Plans() {
       </div>
 
       <p className={styles.fallback}>
-        Don't have the app yet? Downloads coming soon — in the meantime,
-        sign up on the mobile app to unlock upgrades.
+        Don't have the app yet? Get StepBattle on{" "}
+        <a href="https://play.google.com/store/apps/details?id=com.stepbattle.stepbattle" target="_blank" rel="noopener noreferrer">Google Play</a>{" "}
+        or the{" "}
+        <a href="https://apps.apple.com/app/id6836257537" target="_blank" rel="noopener noreferrer">App Store</a>,
+        then sign up to unlock upgrades.
       </p>
     </section>
   );
