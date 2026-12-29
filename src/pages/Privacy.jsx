@@ -44,7 +44,19 @@ export default function Privacy() {
           <li>
             <strong>Location</strong> — coarse city / district for
             local leaderboards; precise GPS only when you actively
-            record a Track session.
+            record a Track session. A recorded Track stores the full
+            route you walked.
+          </li>
+          <li>
+            <strong>Photos you add to a Track</strong> — stored on
+            our servers and served from a public link. Anyone who
+            has that link can open the photo, so please don't attach
+            anything you wouldn't be comfortable sharing publicly.
+          </li>
+          <li>
+            <strong>Things you write</strong> — battle names, clan
+            names and similar text you create in the app. Other
+            players in those battles and clans can see them.
           </li>
           <li>
             <strong>Payment</strong> — Razorpay handles card / UPI /
@@ -83,7 +95,33 @@ export default function Privacy() {
             <strong>Firebase Cloud Messaging</strong> — push
             notification delivery.
           </li>
-          <li>Nobody else. We do not sell your data.</li>
+          <li>
+            <strong>Google</strong> — only if you choose "Continue
+            with Google". Google confirms who you are and passes us
+            your email address, name and profile picture.
+          </li>
+          <li>
+            <strong>Apple</strong> — only if you choose "Sign in
+            with Apple". If you pick "Hide My Email", we never see
+            your real address, only Apple's forwarding one.
+          </li>
+          <li>
+            <strong>Sentry</strong> — crash and error reports, so we
+            can find and fix bugs. Reports carry your account id so
+            we can tell whether a crash actually affected you.
+          </li>
+          <li>
+            <strong>PostHog</strong> — product analytics: which
+            screens get opened, when battles are created, and the
+            age, gender, fitness level and step goal you entered
+            during onboarding. We use it to decide what to build
+            next.
+          </li>
+          <li>
+            Nobody else. We do not sell your data, and none of the
+            services above combine it with data from other apps to
+            advertise to you.
+          </li>
         </ul>
 
         <h2>4. Your controls</h2>
