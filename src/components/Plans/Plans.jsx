@@ -119,7 +119,7 @@ export default function Plans() {
         Don't have the app yet? Get StepBattle on{" "}
         <a href="https://play.google.com/store/apps/details?id=com.stepbattle.stepbattle" target="_blank" rel="noopener noreferrer">Google Play</a>{" "}
         or the{" "}
-        <a href="https://apps.apple.com/app/id6836257537" target="_blank" rel="noopener noreferrer">App Store</a>,
+        <a href="https://apps.apple.com/in/app/stepbattle-streak-wars-wins/id6836257537" target="_blank" rel="noopener noreferrer">App Store</a>,
         then sign up to unlock upgrades.
       </p>
     </section>

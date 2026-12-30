@@ -27,7 +27,7 @@ const PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.stepbattle.stepbattle";
 
 /// StepBattle is on the App Store (live since 2026-12-25).
-const APP_STORE_URL = "https://apps.apple.com/app/id6836257537";
+const APP_STORE_URL = "https://apps.apple.com/in/app/stepbattle-streak-wars-wins/id6836257537";
 
 /// Flip to true once BOTH handovers work, which turns the "open this link
 /// again from your phone" line back on. Until then it is a false promise.
